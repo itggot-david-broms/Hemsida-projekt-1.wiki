@@ -1,3 +1,20 @@
+02/02
+
+## Vad gjordes på lektionen?
+
+Jag lade till en hambergermeny icon och började på js för att få den att fungera
+
+## Vad var svårt?
+
+Att implementera js i hemsidan
+
+## Vad ska göras nästa lekton?
+
+Göra färdigt hamburgermenyn och göra en logotyp.
+
+
+26/01
+
 ## Vad gjordes på lektionen?
 
 Jag skapade hemsidan och lade till header och en knapp.
