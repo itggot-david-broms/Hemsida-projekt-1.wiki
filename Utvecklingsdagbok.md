@@ -1,4 +1,4 @@
-02/02
+# 02/02
 
 ## Vad gjordes på lektionen?
 
@@ -13,7 +13,7 @@ Att implementera js i hemsidan
 Göra färdigt hamburgermenyn och göra en logotyp.
 
 
-26/01
+# 26/01
 
 ## Vad gjordes på lektionen?
 
