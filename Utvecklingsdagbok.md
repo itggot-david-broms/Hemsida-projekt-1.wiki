@@ -1,3 +1,18 @@
+# 09/02
+
+## Vad gjordes på lektionen?
+
+Jag gjorde färdigt hamburgermenyn oc lade till två knappar
+
+## Vad var svårt?
+
+Att få krysset i menyn till högersidan
+
+## Vad ska göras nästa lektion?
+
+Animera hamburgermenyn
+
+
 # 02/02
 
 ## Vad gjordes på lektionen?
