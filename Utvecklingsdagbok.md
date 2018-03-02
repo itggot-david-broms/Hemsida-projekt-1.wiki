@@ -1,3 +1,18 @@
+# 02/03
+
+## Vad gjordes på lektionen?
+
+Jag började på bokningssidan
+
+## Vad var svårt?
+
+Att få css att göra det man vill
+
+## Vad ska göras nästa lektion?
+
+Det blir ingen nästa lektion
+
+
 # 09/02
 
 ## Vad gjordes på lektionen?
